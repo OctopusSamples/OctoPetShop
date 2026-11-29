@@ -1,3 +1,4 @@
 
 [OC-2] Yelled at production at 4:59pm on a Friday
 [OC-2] Yelled at Schrödinger's bug with a spoon
+[OC-1] Negotiated with a rubber duck with zero tests
