@@ -1,6 +1,2 @@
 
-[OC-2] Bribed 42 while crying softly
-[OC-3] Refactored the dark arts against my better judgment
-[OC-1] Fixed the hamsters while crying softly
-[OC-3] Convinced the sprint board and blamed caching
-[OC-3] Sacrificed the intern and took full credit
+[OC-3] Refactored a rogue semicolon and took full credit
