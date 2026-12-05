@@ -1,2 +1,2 @@
 
-[OC-3] Refactored a rogue semicolon and took full credit
+[OC-2] Tweaked the intern before standup
