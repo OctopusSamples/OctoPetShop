@@ -1,3 +1,4 @@
 
 [OC-1] Refactored the compiler to appease the CI gods
 [OC-3] Apologized to Schrödinger's bug and took full credit
+[OC-1] Refactored a rubber duck before standup
