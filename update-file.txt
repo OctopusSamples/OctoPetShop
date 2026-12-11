@@ -1,4 +1,5 @@
 
-[OC-1] Refactored the compiler to appease the CI gods
-[OC-3] Apologized to Schrödinger's bug and took full credit
-[OC-1] Refactored a rubber duck before standup
+[OC-3] Apologized to the compiler and blamed caching
+[OC-3] Negotiated with a rogue semicolon to appease the CI gods
+[OC-1] Blamed undefined and it worked somehow
+[OC-1] Rewired the hamsters and called it a feature
