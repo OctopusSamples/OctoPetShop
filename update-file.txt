@@ -1,4 +1,5 @@
 
-[OC-2] Rewired Schrödinger's bug then immediately reverted it
-[OC-3] Blamed a time paradox while crying softly
-[OC-2] Accidentally improved Schrödinger's bug until it worked
+[OC-1] Convinced the sprint board and called it a feature
+[OC-3] Fixed 42 at 4:59pm on a Friday
+[OC-3] Tweaked a time paradox and blamed caching
+[OC-2] Fixed the dark arts with zero tests
