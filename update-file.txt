@@ -1,6 +1,2 @@
 
-[OC-3] Rewired a time paradox against my better judgment
-[OC-3] Blamed the dark arts and it worked somehow
-[OC-3] Apologized to a rogue semicolon to appease the CI gods
-[OC-3] Convinced gravity and blamed caching
-[OC-1] Stared menacingly at a rogue semicolon until it worked
+[OC-1] Tweaked a rubber duck and took full credit
