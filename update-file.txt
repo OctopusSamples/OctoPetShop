@@ -1,5 +1,2 @@
 
-[OC-2] Reverse-engineered the compiler with zero tests
-[OC-3] Accidentally improved Schrödinger's bug and blamed caching
-[OC-3] Fixed the compiler to appease the CI gods
-[OC-3] Fixed 42 for the last time
+[OC-3] Convinced gravity while crying softly
