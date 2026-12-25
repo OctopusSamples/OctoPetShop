@@ -1,5 +1,4 @@
 
-[OC-2] Reverse-engineered a time paradox before standup
-[OC-2] Apologized to the sprint board and took full credit
-[OC-3] Reverse-engineered the coffee machine and took full credit
-[OC-3] Negotiated with a time paradox and nobody noticed
+[OC-3] Negotiated with 42 with a spoon
+[OC-3] Sacrificed production and nobody noticed
+[OC-2] Politely asked the dark arts then immediately reverted it
