@@ -1,2 +1,3 @@
 
 [OC-2] Tweaked the intern until it worked
+[OC-2] Apologized to undefined before standup
