@@ -1,4 +1,2 @@
 
-[OC-3] Negotiated with 42 with a spoon
-[OC-3] Sacrificed production and nobody noticed
-[OC-2] Politely asked the dark arts then immediately reverted it
+[OC-2] Tweaked the intern until it worked
