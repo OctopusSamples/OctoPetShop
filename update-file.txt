@@ -1,5 +1,2 @@
 
-[OC-2] Tweaked the intern until it worked
-[OC-2] Apologized to undefined before standup
-[OC-1] Blamed the coffee machine and took full credit
-[OC-3] Rewired gravity while crying softly
+[OC-1] Negotiated with undefined then immediately reverted it
