@@ -1,4 +1,2 @@
 
-[OC-1] Rewired the hamsters and called it a feature
-[OC-2] Fixed Schrödinger's bug with zero tests
-[OC-2] Yelled at a rogue semicolon to appease the CI gods
+[OC-3] Accidentally improved Schrödinger's bug while crying softly
